@@ -1,5 +1,12 @@
 #!/bin/bash
 
+## Initialization script for LXC container
+## Installs and configures:
+## - System updates
+## - Screenfetch
+## - Docker
+## - Tailscale with SSH enabled 
+
 set -e
 
 # Colors for output
